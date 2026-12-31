@@ -1,0 +1,54 @@
+:root {
+  --red-950: #240505;
+  --red-900: #3d0b0b;
+  --red-800: #571010;
+  --red-700: #8c1111;
+  --red-600: #b81c1c;
+  --red-500: #d92c2c;
+  --gold-500: #e0a33a;
+  --gold-400: #f0b74a;
+  --gold-300: #ffe1a3;
+  --text-primary: #fff5ea;
+  --text-muted: #e3c4b4;
+  --shadow-card: 0 18px 44px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  /* 背景光晕为装饰层，禁止其造成页面横向滚动 */
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(217, 44, 44, 0.35), transparent 45%),
+    radial-gradient(circle at 85% 5%, rgba(240, 183, 74, 0.18), transparent 40%),
+    linear-gradient(165deg, var(--red-900) 0%, var(--red-950) 55%, #170303 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(240, 183, 74, 0.4);
+}
